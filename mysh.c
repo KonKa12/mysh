@@ -24,6 +24,9 @@ int main(void)
             word = strtok(NULL, " ");
         }
         args[i] = NULL;
+        if (strcmp(args[0], "exit") == 0) {
+            break;
+        }
         if (strcmp(args[0], "cd") == 0) {
             if (args[1] == NULL)
                 fprintf(stderr, "cd: missing folder\n");
